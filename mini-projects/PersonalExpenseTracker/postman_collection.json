@@ -1,0 +1,162 @@
+{
+  "info": {
+    "name": "PersonalExpenseTracker",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "POST transactions",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/transactions",
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"description\": \"Lunch\",\n  \"amount\": 200,\n  \"transactionType\": \"EXPENSE\",\n  \"category\": \"FOOD\",\n  \"transactionDate\": \"2026-01-01\"\n}"
+        }
+      }
+    },
+    {
+      "name": "GET transactions?sort=date",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/transactions?sort=date",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET transactions?sort=amount",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/transactions?sort=amount",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET transactions/1",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/transactions/1",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "PUT transactions/1",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/transactions/1",
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"description\": \"Lunch\",\n  \"amount\": 250,\n  \"transactionType\": \"EXPENSE\",\n  \"category\": \"FOOD\",\n  \"transactionDate\": \"2026-01-01\"\n}"
+        }
+      }
+    },
+    {
+      "name": "GET transactions/category/FOOD",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/transactions/category/FOOD",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET transactions/type/EXPENSE",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/transactions/type/EXPENSE",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET transactions/filter?startDate=2026-01-01&endDate=2026-01-31",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/transactions/filter?startDate=2026-01-01&endDate=2026-01-31",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET transactions/top-expenses",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/transactions/top-expenses",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET transactions/highest-expense",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/transactions/highest-expense",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET transactions/lowest-expense",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/transactions/lowest-expense",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET reports/summary",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/reports/summary",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET reports/categories",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/reports/categories",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET reports/category-wise",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/reports/category-wise",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET reports/category-wise-jdbc",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/reports/category-wise-jdbc",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET reports/monthly?year=2026&month=1",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/reports/monthly?year=2026&month=1",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "DELETE transactions/1",
+      "request": {
+        "url": "http://127.0.0.1:8081/api/transactions/1",
+        "method": "DELETE",
+        "header": []
+      }
+    }
+  ]
+}

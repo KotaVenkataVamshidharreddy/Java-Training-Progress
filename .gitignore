@@ -1,0 +1,50 @@
+target/
+.idea/
+*.iml
+output/*
+!output/.gitkeep
+
+# PDF and Word documents
+*.pdf
+*.doc
+*.docx
+
+# Uppercase document extensions
+*.PDF
+*.DOC
+*.DOCX
+
+# Java compiled files
+*.class
+
+# Maven build files
+target/
+
+# Gradle build files
+.gradle/
+build/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+out/
+
+# Eclipse and Spring Tool Suite files
+.settings/
+.classpath
+.project
+
+# VS Code settings
+.vscode/
+
+# Log files
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db

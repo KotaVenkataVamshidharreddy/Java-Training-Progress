@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Practice bank</title>
+<link rel="stylesheet" href="style.css">
+<header><strong><span>◆</span> Java practice &nbsp; / &nbsp; 02</strong><a href="/actuator/health">System health ↗</a></header>
+<main>
+<h1>Practice bank</h1>
+<p>Fictional money only. Keep 500 in savings or 1,000 in current accounts.</p>
+<div id="stats"></div>
+<section><h2>Open an account</h2>
+<form data-url="accounts"><label>Holder<input required name="accountHolderName" ></label><label>Account type<select name="accountType"><option>SAVINGS</option><option>CURRENT</option></select></label><label>Opening balance<input required name="initialBalance" type="number" min="0.01" step=".01"></label><button>Create account</button></form><h2>Move money</h2><form data-url="payment"><label>Operation<select name="operation"><option>deposit</option><option>withdraw</option><option>transfer</option></select></label><label>Account<select required name="accountNumber"></select></label><label hidden>Recipient<select name="destinationAccountNumber"></select></label><label>Amount<input required name="amount" type="number" min="0.01" step=".01"></label><button>Submit</button></form>
+<div id="notice" role="status"></div></section>
+<section><div class="line"><h2>Accounts</h2><button id="refresh">Refresh</button></div>
+<div class="scroll"><table></table></div><div id="extra"></div></section>
+</main><script src="app.js"></script></html>

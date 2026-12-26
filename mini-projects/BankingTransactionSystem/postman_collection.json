@@ -1,0 +1,140 @@
+{
+  "info": {
+    "name": "BankingTransactionSystem",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "POST accounts",
+      "request": {
+        "url": "http://127.0.0.1:8082/api/accounts",
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"accountHolderName\": \"Vamshi\",\n  \"accountType\": \"SAVINGS\",\n  \"initialBalance\": 10000\n}"
+        }
+      }
+    },
+    {
+      "name": "GET accounts",
+      "request": {
+        "url": "http://127.0.0.1:8082/api/accounts",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET accounts/ACC1001",
+      "request": {
+        "url": "http://127.0.0.1:8082/api/accounts/ACC1001",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET accounts/ACC1001/balance",
+      "request": {
+        "url": "http://127.0.0.1:8082/api/accounts/ACC1001/balance",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "POST transactions/deposit",
+      "request": {
+        "url": "http://127.0.0.1:8082/api/transactions/deposit",
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"accountNumber\": \"ACC1001\",\n  \"amount\": 3000\n}"
+        }
+      }
+    },
+    {
+      "name": "POST transactions/withdraw",
+      "request": {
+        "url": "http://127.0.0.1:8082/api/transactions/withdraw",
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"accountNumber\": \"ACC1001\",\n  \"amount\": 1000\n}"
+        }
+      }
+    },
+    {
+      "name": "POST transactions/transfer",
+      "request": {
+        "url": "http://127.0.0.1:8082/api/transactions/transfer",
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"sourceAccountNumber\": \"ACC1001\",\n  \"destinationAccountNumber\": \"ACC1002\",\n  \"amount\": 2000\n}"
+        }
+      }
+    },
+    {
+      "name": "GET transactions/history/ACC1001",
+      "request": {
+        "url": "http://127.0.0.1:8082/api/transactions/history/ACC1001",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET reports/statement/ACC1001",
+      "request": {
+        "url": "http://127.0.0.1:8082/api/reports/statement/ACC1001",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET reports/daily?date=2026-12-01",
+      "request": {
+        "url": "http://127.0.0.1:8082/api/reports/daily?date=2026-12-01",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET audit-logs",
+      "request": {
+        "url": "http://127.0.0.1:8082/api/audit-logs",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "PATCH accounts/ACC1005/deactivate",
+      "request": {
+        "url": "http://127.0.0.1:8082/api/accounts/ACC1005/deactivate",
+        "method": "PATCH",
+        "header": []
+      }
+    }
+  ]
+}

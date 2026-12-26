@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exam results</title>
+<link rel="stylesheet" href="style.css">
+<header><strong><span>◆</span> Java practice &nbsp; / &nbsp; 03</strong><a href="/actuator/health">System health ↗</a></header>
+<main>
+<h1>Exam results</h1>
+<p>Choose a CSV from the input folder. Use a new import ID for each file.</p>
+<div id="stats"></div>
+<section><h2>Run an import</h2>
+<form data-url="batch/start"><label>Import ID<input required name="importId" value="IMPORT001"></label><label>Input file<input required name="inputFile" value="students.csv"></label><button>Start import</button></form>
+<div id="notice" role="status"></div></section>
+<section><div class="line"><h2>Import history</h2><button id="refresh">Refresh</button></div>
+<div class="scroll"><table></table></div><div id="extra"></div></section>
+</main><script src="app.js"></script></html>

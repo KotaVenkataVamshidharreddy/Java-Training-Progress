@@ -1,0 +1,8 @@
+totalRecords = 8
+processedRecords = 6
+passedStudents = 5
+failedStudents = 1
+rejectedRecords = 2
+highestPercentage = 96.33
+averagePercentage = 68.28
+passPercentage = 83.33

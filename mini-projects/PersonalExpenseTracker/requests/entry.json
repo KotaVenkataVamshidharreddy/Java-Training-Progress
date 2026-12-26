@@ -1,0 +1,7 @@
+{
+  "description": "Lunch",
+  "amount": 200,
+  "transactionType": "EXPENSE",
+  "category": "FOOD",
+  "transactionDate": "2026-01-01"
+}

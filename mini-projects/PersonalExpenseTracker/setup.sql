@@ -1,0 +1,2 @@
+CREATE DATABASE IF NOT EXISTS expense_tracker_db CHARACTER SET utf8mb4;
+CREATE DATABASE IF NOT EXISTS expense_tracker_db_test CHARACTER SET utf8mb4;

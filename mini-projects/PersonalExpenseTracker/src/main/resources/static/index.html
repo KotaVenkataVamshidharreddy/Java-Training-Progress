@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expense tracker</title>
+<link rel="stylesheet" href="style.css">
+<header><strong><span>◆</span> Java practice &nbsp; / &nbsp; 01</strong><a href="/actuator/health">System health ↗</a></header>
+<main>
+<h1>Expense tracker</h1>
+<p>Record income and spending. Totals cover the full ledger.</p>
+<div id="stats"></div>
+<section><h2>New transaction</h2>
+<form data-url="transactions"><label>Description<input required name="description" maxlength="255" placeholder="e.g. Lunch"></label><label>Amount<input required name="amount" type="number" min="0.01" step=".01"></label><label>Type<select name="transactionType"><option>EXPENSE</option><option>INCOME</option></select></label><label>Category<select name="category"><option>FOOD</option><option>RENT</option><option>TRAVEL</option><option>SHOPPING</option><option>ENTERTAINMENT</option><option>MEDICAL</option><option>OTHER</option><option>SALARY</option><option>FREELANCE</option></select></label><label>Date<input required name="transactionDate" type="date"></label><button>Save entry</button></form>
+<div id="notice" role="status"></div></section>
+<section><div class="line"><h2>Transactions</h2><button id="refresh">Refresh</button></div>
+<div class="scroll"><table></table></div><div id="extra"></div></section>
+</main><script src="app.js"></script></html>

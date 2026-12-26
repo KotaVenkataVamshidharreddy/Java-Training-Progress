@@ -1,0 +1,113 @@
+{
+  "info": {
+    "name": "StudentResultProcessingSystem",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "POST batch/start",
+      "request": {
+        "url": "http://127.0.0.1:8083/api/batch/start",
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"importId\": \"IMPORT001\",\n  \"inputFile\": \"students.csv\"\n}"
+        }
+      }
+    },
+    {
+      "name": "GET batch/status/1",
+      "request": {
+        "url": "http://127.0.0.1:8083/api/batch/status/1",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET batch/history",
+      "request": {
+        "url": "http://127.0.0.1:8083/api/batch/history",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET results?importId=IMPORT001",
+      "request": {
+        "url": "http://127.0.0.1:8083/api/results?importId=IMPORT001",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET results/101?importId=IMPORT001",
+      "request": {
+        "url": "http://127.0.0.1:8083/api/results/101?importId=IMPORT001",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET results/passed?importId=IMPORT001",
+      "request": {
+        "url": "http://127.0.0.1:8083/api/results/passed?importId=IMPORT001",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET results/failed?importId=IMPORT001",
+      "request": {
+        "url": "http://127.0.0.1:8083/api/results/failed?importId=IMPORT001",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET results/top?importId=IMPORT001",
+      "request": {
+        "url": "http://127.0.0.1:8083/api/results/top?importId=IMPORT001",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET reports/summary?importId=IMPORT001",
+      "request": {
+        "url": "http://127.0.0.1:8083/api/reports/summary?importId=IMPORT001",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET reports/rejected?importId=IMPORT001",
+      "request": {
+        "url": "http://127.0.0.1:8083/api/reports/rejected?importId=IMPORT001",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "GET reports/grade-wise?importId=IMPORT001",
+      "request": {
+        "url": "http://127.0.0.1:8083/api/reports/grade-wise?importId=IMPORT001",
+        "method": "GET",
+        "header": []
+      }
+    },
+    {
+      "name": "POST batch/restart/1",
+      "request": {
+        "url": "http://127.0.0.1:8083/api/batch/restart/1",
+        "method": "POST",
+        "header": []
+      }
+    }
+  ]
+}

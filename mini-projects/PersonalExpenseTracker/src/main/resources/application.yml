@@ -1,0 +1,23 @@
+server:
+  address: 127.0.0.1
+  port: 8081
+spring:
+  application:
+    name: PersonalExpenseTracker
+  datasource:
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/expense_tracker_db
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+management:
+  endpoints.web.exposure.include: health,info,metrics
+  info.env.enabled: true
+info:
+  app:
+    name: PersonalExpenseTracker
+    version: 1.0.0
+    description: Personal income and expense reports
+

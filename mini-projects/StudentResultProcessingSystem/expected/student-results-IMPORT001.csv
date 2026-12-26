@@ -1,0 +1,7 @@
+studentId,name,maths,physics,chemistry,totalMarks,percentage,grade,resultStatus
+101,"Vamshi",90,85,95,270,90.00,A+,PASS
+102,"Rahul",70,80,75,225,75.00,B,PASS
+103,"Kiran",25,40,35,100,33.33,F,FAIL
+104,"Priya",95,98,96,289,96.33,A+,PASS
+105,"Arjun",60,65,70,195,65.00,C,PASS
+108,"Ajay",40,50,60,150,50.00,D,PASS

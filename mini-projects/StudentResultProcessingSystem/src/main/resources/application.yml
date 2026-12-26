@@ -1,0 +1,37 @@
+server:
+  address: 127.0.0.1
+  port: 8083
+spring:
+  application:
+    name: StudentResultProcessingSystem
+  datasource:
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/student_batch_db
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+  batch:
+    job:
+      enabled: false
+    jdbc:
+      initialize-schema: always
+practice:
+  input: input
+  output: output
+  chunk: 5
+  skip: 20
+  retry: 3
+logging:
+  level:
+    com.practice.studentbatch: INFO
+management:
+  endpoints.web.exposure.include: health,info,metrics
+  info.env.enabled: true
+info:
+  app:
+    name: StudentResultProcessingSystem
+    version: 1.0.0
+    description: CSV exam result processing
+
